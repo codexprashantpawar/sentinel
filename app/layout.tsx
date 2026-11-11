@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
+import './route-content.css'
 
 export const metadata: Metadata = {
   title: 'AI Gatekeeper | Intelligent Security Operations',
